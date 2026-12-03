@@ -66,8 +66,11 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 bg-bg">
       <div className="mx-auto flex h-20 w-full max-w-[1120px] items-center justify-between px-6 md:px-8">
         <Link href="/" className="flex items-center gap-3" aria-label={`${profile.name}, home`}>
-          <span className="grid size-9 place-items-center rounded-full bg-accent-strong font-display text-[19px] leading-none text-white">
-            {profile.monogram}
+          <span className="grid size-9 place-items-center rounded-[10px] border border-line-strong bg-card text-[14px] font-bold leading-none tracking-[-0.04em] text-fg">
+            <span>
+              {profile.monogram}
+              <span className="text-accent">.</span>
+            </span>
           </span>
           <span className="hidden whitespace-nowrap text-[15px] font-medium sm:inline md:hidden lg:inline">{profile.name}</span>
         </Link>
