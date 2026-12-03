@@ -49,17 +49,35 @@ export function AboutSection() {
               <ol className="border-t border-line">
                 {timeline.map((t, i) => (
                   <li key={i} className={`grid gap-1 border-b border-line py-5 ${t.placeholder ? "border-dashed" : ""}`}>
-                    <span className="font-mono text-[13px] text-fg-3">{t.period}</span>
-                    <span className="text-[17px] font-medium">
-                      {t.role} <span className="font-normal text-fg-2">· {t.organization}</span>
+                    <span className="font-mono text-[13px] text-fg-3">
+                      {t.period}
+                      {t.location && ` · ${t.location}`}
                     </span>
-                    <span className="text-[15px] text-fg-2">{t.summary}</span>
+                    <span className="font-display text-[24px] leading-tight">{t.organization}</span>
+                    <span className="text-[16px] font-medium">{t.role}</span>
+                    {t.progression && t.progression.length > 0 && (
+                      <span className="text-[14px] text-fg-3">Earlier roles here: {t.progression.join(" · ")}</span>
+                    )}
+                    <span className="mt-1 text-[15px] leading-[1.6] text-fg-2">{t.summary}</span>
                     {t.placeholder && <PlaceholderNote where="src/content/profile.ts" />}
                   </li>
                 ))}
               </ol>
             </div>
           )}
+          <div>
+            <h3 className="mb-4 text-[15px] font-medium text-fg-2">Education</h3>
+            <ul className="border-t border-line">
+              {profile.education.map((e) => (
+                <li key={e.title} className="grid gap-0.5 border-b border-line py-4">
+                  <span className="font-mono text-[13px] text-fg-3">{e.period}</span>
+                  <span className="text-[16px]">{e.title}</span>
+                  <span className="text-[14px] text-fg-2">{e.institution}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-[14px] text-fg-2">Languages: {profile.languages}</p>
+          </div>
         </div>
       </div>
     </Section>
@@ -134,7 +152,7 @@ export function SiteFooter() {
     <footer className="border-t border-line py-10">
       <Container className="flex flex-col gap-3 text-[14px] text-fg-3 sm:flex-row sm:items-center sm:justify-between">
         <span>
-          © {profile.name}. {profile.location}.
+          © {profile.fullName}. {profile.location}.
         </span>
         <span>Built with Next.js, Tailwind CSS and Motion.</span>
       </Container>

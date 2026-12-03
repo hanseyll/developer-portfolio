@@ -9,17 +9,17 @@ export const skillGroups: SkillGroup[] = [
   {
     title: "AI & LLM engineering",
     note: "Retrieval, grounding and evaluation of systems built on language models.",
-    items: ["LLMs", "RAG", "Embeddings", "AI agents", "Prompt engineering", "Tool calling", "Vector databases"],
+    items: ["LLMs", "RAG", "Embeddings", "AI agents", "Prompt engineering", "Tool calling", "Structured outputs", "Vector databases", "LLM API integration"],
   },
   {
     title: "Backend engineering",
     note: "Services and APIs, in Java and Python.",
-    items: ["Java", "Spring Boot", "Python", "FastAPI", "REST APIs", "Microservices", "Reactive programming"],
+    items: ["Java", "Spring Boot", "Spring WebFlux", "Hibernate / JPA", "Python", "FastAPI", "REST APIs", "Microservices", "Reactive programming"],
   },
   {
     title: "Infrastructure",
     note: "Running it, storing it, shipping it.",
-    items: ["AWS", "Docker", "PostgreSQL", "Redis", "RabbitMQ", "CI/CD"],
+    items: ["AWS", "Docker", "Kubernetes", "Terraform", "Jenkins", "CI/CD", "Datadog", "PostgreSQL", "MySQL", "MongoDB", "Redis", "RabbitMQ"],
   },
   {
     title: "Software architecture",
