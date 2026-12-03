@@ -101,7 +101,7 @@ export const profile = {
   ],
 
   site: {
-    url: "https://javier-gonzalez-snowy.vercel.app",
+    url: "https://javigonzalezdev.vercel.app",
     description:
       "Javier Gonzalez, Backend Engineer moving into AI and LLM engineering. Projects in retrieval-augmented generation, LLM systems and backend architecture.",
   },
