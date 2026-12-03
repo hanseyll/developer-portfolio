@@ -1,6 +1,6 @@
 ---
 name: Developer portfolio
-direction: "a dark personal page": bold greeting with the name in blue, a hand-drawn portrait, real product screenshots
+direction: "a dark personal page": bold greeting with the name in blue, the owner's photo, real product screenshots
 colors:
   bg: "#0A0B0D"
   bg-2: "#111317"
@@ -13,7 +13,6 @@ colors:
   accent: "#3B82F6"
   accent-strong: "#2563EB"
   accent-text: "#5B9CF8"
-  portrait-disc: "#DCE7F9"
   status-open: "#1F9D55"
 typography:
   display: "Instrument Serif (OFL, @fontsource, self-hosted), Georgia fallback"
@@ -31,14 +30,13 @@ motion: { in: 150ms, out: 120ms, ease: "cubic-bezier(.2,.8,.2,1)" }
 Dark and confident, after a second reference the owner chose (2026-12-03), with a
 professional blue instead of the reference's neon green. A big sans greeting with the
 name in blue ("I'm Javier."), the role line with a blue divider, a serif line under it,
-and the portrait on the right. Section titles end with an accented word ("About me.").
+and the owner's photo on the right. Section titles end with an accented word ("About me.").
 Sections alternate between the base and a slightly raised tone. Professional through
 restraint: one hue, hairlines, no stock photos, no gradients on controls.
 
 ## Signature elements
-- **The portrait disc.** An Open Peeps figure (Pablo Stanley, CC0), composed with
-  react-peeps, drawn in near-black on a pale blue disc with a thin blue ring and a soft
-  blue halo. File: `public/illustrations/portrait.svg`; replace it to change the drawing.
+- **The portrait disc.** The owner's own photo (`public/portrait.webp`, 800×800, natural
+  colour) in a circle with a thin blue ring and a soft blue halo behind it.
 - **Real product screenshots in a browser frame** on project cards (captured from the
   live demo, `public/screenshots/`). Never mock-ups.
 - **The floating pill nav.** Icons plus labels; the active section is a blue pill.

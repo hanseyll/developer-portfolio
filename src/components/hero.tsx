@@ -89,18 +89,17 @@ export function Hero() {
           </FadeIn>
         </div>
 
-        <FadeIn delay={0.2} className="relative mx-auto w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[420px]">
+        <FadeIn delay={0.2} className="relative order-first ml-2 w-full max-w-[200px] sm:max-w-[260px] lg:order-none lg:mx-auto lg:max-w-[420px]">
           <div aria-hidden className="pointer-events-none absolute inset-[-14%] -z-10 bg-[radial-gradient(closest-side,rgb(59_130_246/0.22),transparent)]" />
-          <div className="relative aspect-square overflow-hidden rounded-full bg-[#dce7f9] ring-1 ring-accent/40 ring-offset-8 ring-offset-bg">
-          <Image
-            src="/illustrations/portrait.svg"
-            alt=""
-            width={804}
-            height={1115}
-            priority
-            unoptimized
-            className="absolute bottom-0 left-1/2 h-auto w-[74%] -translate-x-1/2 select-none"
-          />
+          <div className="relative aspect-square overflow-hidden rounded-full bg-card ring-1 ring-accent/40 ring-offset-8 ring-offset-bg">
+            <Image
+              src="/portrait.webp"
+              alt={`Portrait of ${profile.fullName}`}
+              fill
+              priority
+              sizes="(min-width: 1024px) 420px, 260px"
+              className="object-cover"
+            />
           </div>
         </FadeIn>
       </Container>
