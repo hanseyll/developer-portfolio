@@ -11,7 +11,7 @@ export function ProjectsSection() {
   return (
     <Section
       id="projects"
-      title="Selected work"
+      title="Selected projects"
       intro="Systems I have designed and built end to end. Each case study covers the problem, the architecture, the decisions and how the result was evaluated."
     >
       <div className="flex flex-col gap-8">
@@ -27,7 +27,7 @@ export function ProjectsSection() {
 export function AboutSection() {
   const timeline = visible(profile.timeline);
   return (
-    <Section id="about" title="About">
+    <Section id="about" title="About me" tone="raised">
       <div className="grid gap-16 lg:grid-cols-[1.3fr_1fr]">
         <div className="flex max-w-[62ch] flex-col gap-6 text-[18px] leading-[1.7] text-fg-2 first:[&>p]:text-fg">
           {profile.about.map((para) => (
@@ -114,11 +114,11 @@ export function ContactSection() {
     { label: "GitHub", link: links.github, text: links.github.href.replace(/^https?:\/\//, "") },
   ].filter((r) => isShown(r.link));
   return (
-    <section id="contact" aria-labelledby="contact-title" className="border-t border-line py-24 md:py-32">
+    <section id="contact" aria-labelledby="contact-title" className="border-t border-line bg-bg-2 py-24 md:py-32">
       <Container className="grid gap-12 lg:grid-cols-[1.3fr_1fr] lg:items-end">
         <div>
-          <h2 id="contact-title" className="font-display text-[44px] leading-[1.02] tracking-[-0.015em] md:text-[64px]">
-            Have an interesting problem to solve? Let&apos;s talk.
+          <h2 id="contact-title" className="text-[40px] font-semibold leading-[1.02] tracking-[-0.035em] md:text-[60px]">
+            Have an interesting problem to solve? <span className="text-accent">Let&apos;s talk.</span>
           </h2>
           <p className="mt-6 max-w-[52ch] text-[17px] text-fg-2">
             I am interested in AI and LLM engineering roles, and in backend problems where correctness, cost and

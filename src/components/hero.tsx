@@ -29,17 +29,23 @@ export function Hero() {
           </FadeIn>
 
           <FadeIn delay={0.05}>
-            <h1 id="hero-title" className="text-[56px] font-semibold leading-[0.95] tracking-[-0.045em] sm:text-[72px] md:text-[88px]">
-              Hi, I&apos;m {firstName}.
+            <h1 id="hero-title" className="text-[60px] font-semibold leading-[0.95] tracking-[-0.045em] sm:text-[76px] md:text-[96px]">
+              <span className="mb-4 block text-[17px] font-normal tracking-normal text-fg-2">Hi there,</span>
+              I&apos;m <span className="text-accent">{firstName}.</span>
             </h1>
-            <p className="mt-5 max-w-[22ch] font-display text-[36px] leading-[1.05] tracking-[-0.01em] md:text-[46px]">
+            <p className="mt-5 text-[18px] text-fg md:text-[20px]">
+              {profile.title}
+              <span className="mx-2.5 text-accent" aria-hidden>|</span>
+              <span className="sr-only">, </span>
+              {profile.focus}
+            </p>
+            <p className="mt-6 max-w-[22ch] font-display text-[34px] leading-[1.05] tracking-[-0.01em] text-fg-2 md:text-[42px]">
               {profile.headline}
             </p>
           </FadeIn>
 
           <FadeIn delay={0.1}>
-            <p className="mt-7 max-w-[54ch] text-[18px] leading-relaxed text-fg">{profile.summary}</p>
-            <p className="mt-3 max-w-[60ch] text-[16px] text-fg-2">{profile.intro}</p>
+            <p className="mt-7 max-w-[58ch] text-[17px] leading-relaxed text-fg-2">{profile.intro}</p>
 
             <ul className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[15px] text-fg-2">
               <li className="inline-flex items-center gap-2">
@@ -84,7 +90,9 @@ export function Hero() {
           </FadeIn>
         </div>
 
-        <FadeIn delay={0.2} className="mx-auto w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[420px]">
+        <FadeIn delay={0.2} className="relative mx-auto w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[420px]">
+          <div aria-hidden className="pointer-events-none absolute inset-[-14%] -z-10 bg-[radial-gradient(closest-side,rgb(59_130_246/0.22),transparent)]" />
+          <div className="relative aspect-square overflow-hidden rounded-full bg-[#dce7f9] ring-1 ring-accent/40 ring-offset-8 ring-offset-bg">
           <Image
             src="/illustrations/portrait.svg"
             alt=""
@@ -92,8 +100,9 @@ export function Hero() {
             height={1115}
             priority
             unoptimized
-            className="h-auto w-full select-none"
+            className="absolute bottom-0 left-1/2 h-auto w-[74%] -translate-x-1/2 select-none"
           />
+          </div>
         </FadeIn>
       </Container>
     </section>

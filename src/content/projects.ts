@@ -27,6 +27,8 @@ export interface Project {
   tech: string[];
   repo?: string;
   demo?: string;
+  /** A real capture of the running product, shown in a browser frame on the card. */
+  screenshot?: { src: string; alt: string; width: number; height: number; caption: string };
   placeholder?: boolean;
   detail?: ProjectDetail;
 }
@@ -65,6 +67,13 @@ export const projects: Project[] = [
     tech: ["Python", "FastAPI", "OpenAI API", "Embeddings", "PostgreSQL", "pgvector", "Redis", "Docker", "RAG"],
     repo: "https://github.com/hanseyll/enterprise-ai-knowledge-assistant",
     demo: "https://knowledge-assistant-szop.onrender.com",
+    screenshot: {
+      src: "/screenshots/knowledge-assistant-answer.webp",
+      alt: "The live app answering “How much does the Business plan cost?” for a sales user, with the cited source in the margin and the run's latency, tokens and cost below.",
+      width: 800,
+      height: 500,
+      caption: "The live demo, answering as a sales user.",
+    },
     detail: {
       overview: [
         "Employees ask questions in natural language and get answers drawn only from the documents they are allowed to read. Every claim in an answer links to the passage it came from, and when the documents do not contain the answer the assistant says so instead of guessing.",

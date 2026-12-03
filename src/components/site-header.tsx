@@ -66,19 +66,19 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 bg-bg">
       <div className="mx-auto flex h-20 w-full max-w-[1120px] items-center justify-between px-6 md:px-8">
         <Link href="/" className="flex items-center gap-3" aria-label={`${profile.name}, home`}>
-          <span className="grid size-9 place-items-center rounded-full bg-fg font-display text-[19px] leading-none text-bg">
+          <span className="grid size-9 place-items-center rounded-full bg-accent-strong font-display text-[19px] leading-none text-white">
             {profile.monogram}
           </span>
           <span className="hidden whitespace-nowrap text-[15px] font-medium sm:inline md:hidden lg:inline">{profile.name}</span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 rounded-full border border-line bg-bg p-1.5 shadow-[0_1px_3px_rgb(17_17_19/0.06)] md:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 rounded-full border border-line bg-bg-2 p-1.5 md:flex">
           {NAV.map((n) => (
             <Link
               key={n.id}
               href={`/#${n.id}`}
               aria-current={active === n.id ? "true" : undefined}
-              className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[14px] text-fg-2 transition-colors duration-150 hover:text-fg aria-[current=true]:bg-fg aria-[current=true]:text-bg"
+              className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[14px] text-fg-2 transition-colors duration-150 hover:text-fg aria-[current=true]:bg-accent-strong aria-[current=true]:text-white"
             >
               <n.icon size={16} strokeWidth={1.75} aria-hidden />
               {n.label}

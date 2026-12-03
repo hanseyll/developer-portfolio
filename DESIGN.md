@@ -1,16 +1,19 @@
 ---
 name: Developer portfolio
-direction: "a personal sketchbook page": white paper, a hand-drawn portrait, bold name, serif voice
+direction: "a dark personal page": bold greeting with the name in blue, a hand-drawn portrait, real product screenshots
 colors:
-  bg: "#FFFFFF"
-  bg-2: "#F7F7F5"
-  card: "#F2F2EF"
-  border: "#E6E5E1"
-  border-strong: "#CFCDC7"
-  text: "#111113"
-  text-2: "#4F4F57"
-  text-3: "#6B6B73"
-  accent: "#1F4FD8"
+  bg: "#0A0B0D"
+  bg-2: "#111317"
+  card: "#16181D"
+  border: "#23262C"
+  border-strong: "#343841"
+  text: "#F4F5F7"
+  text-2: "#A3A7B0"
+  text-3: "#8A8F99"
+  accent: "#3B82F6"
+  accent-strong: "#2563EB"
+  accent-text: "#5B9CF8"
+  portrait-disc: "#DCE7F9"
   status-open: "#1F9D55"
 typography:
   display: "Instrument Serif (OFL, @fontsource, self-hosted), Georgia fallback"
@@ -25,30 +28,34 @@ motion: { in: 150ms, out: 120ms, ease: "cubic-bezier(.2,.8,.2,1)" }
 # Design
 
 ## Point of view
-Light and personal, after a reference the owner chose (2026-12-03): a white page, a big
-sans greeting ("Hi, I'm Javier."), a serif line under it, and a hand-drawn portrait on
-the right. Professional through restraint: near-black ink, almost no colour, hairlines.
-The engineering depth lives further down: numbered figures with captions, spec lists
-instead of skill bars, decisions written down with their trade-offs.
+Dark and confident, after a second reference the owner chose (2026-12-03), with a
+professional blue instead of the reference's neon green. A big sans greeting with the
+name in blue ("I'm Javier."), the role line with a blue divider, a serif line under it,
+and the portrait on the right. Section titles end with an accented word ("About me.").
+Sections alternate between the base and a slightly raised tone. Professional through
+restraint: one hue, hairlines, no stock photos, no gradients on controls.
 
 ## Signature elements
-- **The portrait.** An Open Peeps figure (Pablo Stanley, CC0), composed with react-peeps
-  and saved as a static SVG at `public/illustrations/portrait.svg`. It is generic on
-  purpose; the owner's own drawing can replace the file without code changes.
-- **The floating pill nav.** Icons plus labels; the active section is a filled black pill.
-- **Fig. 1, the live pipeline**, now on the project page (Solution): the real retrieval
-  pipeline with a single pulse travelling through it. Static under reduced motion.
+- **The portrait disc.** An Open Peeps figure (Pablo Stanley, CC0), composed with
+  react-peeps, drawn in near-black on a pale blue disc with a thin blue ring and a soft
+  blue halo. File: `public/illustrations/portrait.svg`; replace it to change the drawing.
+- **Real product screenshots in a browser frame** on project cards (captured from the
+  live demo, `public/screenshots/`). Never mock-ups.
+- **The floating pill nav.** Icons plus labels; the active section is a blue pill.
+- **Fig. 1, the live pipeline**, on the project page (Solution). Static under reduced motion.
 
 ## Colour
-95 % neutrals. Near-black (#111113) is the primary: buttons, active nav, monogram.
-The single accent, ink blue #1F4FD8, is only for links, focus rings and the pipeline
-pulse. Green appears once, as the availability dot. No gradients.
+95 % neutrals. Blue #2563EB fills the primary button, active nav and monogram (white
+text, 5.2:1). #3B82F6 colours the name, accented title words and the pipeline pulse;
+#5B9CF8 is link text. Green appears once, as the availability dot. The only gradient is
+the soft halo behind the portrait.
 
 ## Typography
 | Role | Face | Size |
 |---|---|---|
-| Greeting (h1) | Geist Sans 600, tracking -0.045em | 56–88 |
-| Hero line, section titles | Instrument Serif | 36–52 |
+| Greeting (h1) | Geist Sans 600, tracking -0.045em | 60–96 |
+| Section titles | Geist Sans 600, last word in blue | 40–56 |
+| Hero line, project and company names | Instrument Serif | 24–42 |
 | Figure caption | Instrument Serif italic | 17–18 |
 | Body | Geist Sans | 16–18, line 1.6 |
 | Labels, tags, metadata | Geist Mono | 13 |
