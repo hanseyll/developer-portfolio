@@ -30,13 +30,12 @@ export function Hero() {
 
           <FadeIn delay={0.05}>
             <h1 id="hero-title" className="text-[60px] font-semibold leading-[0.95] tracking-[-0.045em] sm:text-[76px] md:text-[96px]">
-              <span className="mb-4 block text-[17px] font-normal tracking-normal text-fg-2">Hi there,</span>
+              <span className="mb-4 block text-[17px] font-normal tracking-normal text-fg-2">Hi there,</span>{" "}
               I&apos;m <span className="text-accent">{firstName}.</span>
             </h1>
             <p className="mt-5 text-[18px] text-fg md:text-[20px]">
-              {profile.title}
-              <span className="mx-2.5 text-accent" aria-hidden>|</span>
-              <span className="sr-only">, </span>
+              {profile.title}{" "}
+              <span className="mx-1.5 text-accent">|</span>{" "}
               {profile.focus}
             </p>
             <p className="mt-6 max-w-[22ch] font-display text-[34px] leading-[1.05] tracking-[-0.01em] text-fg-2 md:text-[42px]">
