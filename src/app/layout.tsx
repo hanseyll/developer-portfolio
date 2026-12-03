@@ -17,7 +17,10 @@ export const metadata: Metadata = {
     title: `${profile.name}, ${profile.title} | ${profile.focus}`,
     description: profile.site.description,
     type: "website",
+    url: "/",
+    images: [{ url: "/portrait.webp", width: 1254, height: 1254, alt: `Portrait of ${profile.fullName}` }],
   },
+  twitter: { card: "summary" },
 };
 
 export const viewport: Viewport = { themeColor: "#0a0b0d", colorScheme: "dark" };
