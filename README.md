@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Developer portfolio
 
-## Getting Started
-
-First, run the development server:
+Personal site of Javier Gonzalez, Backend Engineer moving into AI & LLM engineering.
+Next.js 16 (App Router, Cache Components), React 19, TypeScript, Tailwind CSS 4, Motion,
+Lucide. Fonts are self-hosted (Geist, Instrument Serif).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build && npm start
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Editing content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Everything personal lives in `src/content/`:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| File | What it holds |
+|---|---|
+| `profile.ts` | name, headline, availability, links, resume, bio, timeline, "now" list, site URL |
+| `projects.ts` | project cards and the full case-study data (`detail`) for `/projects/[slug]` |
+| `skills.ts` | technical expertise groups |
 
-## Learn More
+Entries marked `placeholder: true` (LinkedIn, email, timeline, the "next project") show in
+`npm run dev` with a dashed outline and a "Placeholder" note, and are **left out of
+production builds**. Replace them with real data and remove the flag.
 
-To learn more about Next.js, take a look at the following resources:
+- Resume: put `resume.pdf` in `public/` and set `profile.resume.available` to `true`.
+- New project: append to `projects` in `projects.ts`. With a `detail` object it gets a
+  case-study page; without one it only appears in the list.
+- Site URL for metadata: `profile.site.url`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Design decisions and tokens: [DESIGN.md](DESIGN.md).
