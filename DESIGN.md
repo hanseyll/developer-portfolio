@@ -82,5 +82,4 @@ changes on fine pointers. No scroll-reveal on every section.
   production builds.
 
 ## Known gaps
-- LinkedIn is a placeholder (not in the resume).
 - Only one finished project.

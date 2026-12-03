@@ -110,7 +110,7 @@ export function ContactSection() {
   const { links } = profile;
   const rows = [
     { label: "Email", link: links.email, text: links.email.href.replace("mailto:", "") },
-    { label: "LinkedIn", link: links.linkedin, text: links.linkedin.href.replace(/^https?:\/\/(www\.)?/, "") },
+    { label: "LinkedIn", link: links.linkedin, text: links.linkedin.href.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") },
     { label: "GitHub", link: links.github, text: links.github.href.replace(/^https?:\/\//, "") },
   ].filter((r) => isShown(r.link));
   return (

@@ -51,7 +51,7 @@ export const profile = {
 
   links: {
     github: { label: "GitHub", href: "https://github.com/hanseyll" } as Link,
-    linkedin: { label: "LinkedIn", href: "https://www.linkedin.com/in/your-handle", placeholder: true } as Link,
+    linkedin: { label: "LinkedIn", href: "https://www.linkedin.com/in/javigonzalezdev/" } as Link,
     email: { label: "Email", href: "mailto:javierjosegonzal3z@gmail.com" } as Link,
   },
 
