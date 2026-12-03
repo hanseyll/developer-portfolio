@@ -97,7 +97,7 @@ export function Hero() {
               alt={`Portrait of ${profile.fullName}`}
               fill
               priority
-              sizes="(min-width: 1024px) 420px, 260px"
+              unoptimized
               className="object-cover"
             />
           </div>

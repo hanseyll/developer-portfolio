@@ -35,8 +35,8 @@ Sections alternate between the base and a slightly raised tone. Professional thr
 restraint: one hue, hairlines, no stock photos, no gradients on controls.
 
 ## Signature elements
-- **The portrait disc.** The owner's own photo (`public/portrait.webp`, 800×800, natural
-  colour) in a circle with a thin blue ring and a soft blue halo behind it.
+- **The portrait disc.** The owner's own photo (`public/portrait.webp`, the original 1254×1254 file,
+  served unoptimized so it is never recompressed) in a circle with a thin blue ring and a soft blue halo behind it.
 - **Real product screenshots in a browser frame** on project cards (captured from the
   live demo, `public/screenshots/`). Never mock-ups.
 - **The floating pill nav.** Icons plus labels; the active section is a blue pill.
