@@ -5,7 +5,7 @@ import type { ComponentProps, ReactNode } from "react";
 const base =
   "inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-4 text-[15px] font-medium transition-colors duration-150 ease-out-soft";
 const variants = {
-  primary: "bg-fg text-bg hover:bg-[#e4e4e7] active:scale-[.985]",
+  primary: "bg-fg text-bg hover:bg-[#2a2a2e] active:scale-[.985]",
   secondary: "border border-line-strong text-fg hover:border-fg-3 hover:bg-card active:scale-[.985]",
   quiet: "px-0 text-fg-2 hover:text-fg",
 } as const;

@@ -1,72 +1,73 @@
 ---
 name: Developer portfolio
-direction: "a system design document": figures, captions, spec tables
+direction: "a personal sketchbook page": white paper, a hand-drawn portrait, bold name, serif voice
 colors:
-  bg: "#09090B"
-  bg-2: "#141418"
-  card: "#18181B"
-  border: "#27272A"
-  border-strong: "#3F3F46"
-  text: "#FAFAFA"
-  text-2: "#A1A1AA"
-  text-3: "#8A8A93"
-  accent: "#8B5CF6"
-  accent-text: "#A78BFA"
+  bg: "#FFFFFF"
+  bg-2: "#F7F7F5"
+  card: "#F2F2EF"
+  border: "#E6E5E1"
+  border-strong: "#CFCDC7"
+  text: "#111113"
+  text-2: "#4F4F57"
+  text-3: "#6B6B73"
+  accent: "#1F4FD8"
+  status-open: "#1F9D55"
 typography:
   display: "Instrument Serif (OFL, @fontsource, self-hosted), Georgia fallback"
   sans: "Geist Sans (OFL, geist package, self-hosted)"
   mono: "Geist Mono"
-  scale: [13, 14, 16, 18, 22, 28, 40, 56, 72]
+  scale: [13, 14, 16, 18, 22, 28, 36, 46, 56, 72, 88]
 spacing: [4, 8, 12, 16, 24, 32, 48, 64, 96, 128]
-rounded: { sm: 4, md: 6, lg: 10 }
+rounded: { sm: 4, md: 6, lg: 10, pill: 9999 }
 motion: { in: 150ms, out: 120ms, ease: "cubic-bezier(.2,.8,.2,1)" }
 ---
 
 # Design
 
 ## Point of view
-An engineer's portfolio should read like a good **system design document**: numbered
-figures with captions, spec tables instead of skill bars, decisions written down with
-their trade-offs. Dark, quiet, precise. The editorial voice comes from a serif display
-face (Instrument Serif) used only for headlines and figure captions; everything else is
-Geist Sans and Geist Mono.
+Light and personal, after a reference the owner chose (2026-12-03): a white page, a big
+sans greeting ("Hi, I'm Javier."), a serif line under it, and a hand-drawn portrait on
+the right. Professional through restraint: near-black ink, almost no colour, hairlines.
+The engineering depth lives further down: numbered figures with captions, spec lists
+instead of skill bars, decisions written down with their trade-offs.
 
-## Signature element
-**Fig. 1, the live pipeline.** The hero shows the real retrieval pipeline of the featured
-project (question → embed → hybrid retrieval → access filter → generation → cited
-answer), with a single pulse travelling through it. It is the actual architecture, not an
-abstract network, so it says what the engineer builds. Static under reduced motion.
+## Signature elements
+- **The portrait.** An Open Peeps figure (Pablo Stanley, CC0), composed with react-peeps
+  and saved as a static SVG at `public/illustrations/portrait.svg`. It is generic on
+  purpose; the owner's own drawing can replace the file without code changes.
+- **The floating pill nav.** Icons plus labels; the active section is a filled black pill.
+- **Fig. 1, the live pipeline**, now on the project page (Solution): the real retrieval
+  pipeline with a single pulse travelling through it. Static under reduced motion.
 
 ## Colour
-The palette was given by the owner. 95 % neutrals. The accent (#8B5CF6) is used
-sparingly: the pipeline pulse, focus rings, the availability dot, link text (as the
-lighter #A78BFA for 4.5:1 contrast). The primary button is near-white, not violet.
-One very soft radial wash sits behind the hero figure; no other gradients.
-
-Note: the `frontend-taste` skill warns that violet reads as "AI-made". The owner chose
-it explicitly; it is one token (`--accent` in `globals.css`) if it is ever swapped.
+95 % neutrals. Near-black (#111113) is the primary: buttons, active nav, monogram.
+The single accent, ink blue #1F4FD8, is only for links, focus rings and the pipeline
+pulse. Green appears once, as the availability dot. No gradients.
 
 ## Typography
 | Role | Face | Size |
 |---|---|---|
-| Hero headline | Instrument Serif | 56–72 |
-| Section title | Instrument Serif | 40 |
-| Figure caption | Instrument Serif italic | 18 |
+| Greeting (h1) | Geist Sans 600, tracking -0.045em | 56–88 |
+| Hero line, section titles | Instrument Serif | 36–52 |
+| Figure caption | Instrument Serif italic | 17–18 |
 | Body | Geist Sans | 16–18, line 1.6 |
 | Labels, tags, metadata | Geist Mono | 13 |
 Sentence case. No tracked capitals. Nothing below 13 px.
 
 ## Layout
-Max width 1120 px, 24 px gutters on mobile. Sections separated by a hairline and 96–128
-px of space. Header sticky, opaque, 1 px hairline, no blur.
+Max width 1120 px, 24 px gutters on mobile. Hero is two columns from 1024 px (text,
+portrait), stacked below. Sections separated by a hairline and 96–128 px of space.
+Header sticky and opaque, no hairline: the pill carries the structure. Below 768 px the
+nav becomes a menu button with a full-width panel.
 
 ## Components
-Buttons (primary near-white, secondary bordered), tag (mono, hairline), project card
-(one recipe), spec table (skills), timeline, architecture diagram (data-driven SVG).
+Buttons (primary near-black, secondary bordered, 6 px radius), pills (nav, contact
+chips, availability), tag (mono, hairline), project card (one recipe), spec list
+(skills), timeline, architecture diagram (data-driven SVG).
 
 ## Motion
 One entrance for the hero (opacity + 8 px), the pipeline pulse, hover colour/border
-changes and a 2 px card lift on fine pointers. No scroll-reveal on every section.
+changes on fine pointers. No scroll-reveal on every section.
 `prefers-reduced-motion` turns all of it off.
 
 ## Content rules
@@ -76,6 +77,5 @@ changes and a 2 px card lift on fine pointers. No scroll-reveal on every section
   production builds.
 
 ## Known gaps
-- No resume file yet (`profile.resume.available` is false).
-- LinkedIn and email are placeholders.
+- LinkedIn is a placeholder (not in the resume).
 - Only one finished project.

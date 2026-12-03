@@ -14,7 +14,7 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
         ) : (
           <div className="grid aspect-[16/9] place-items-center font-mono text-[13px] text-fg-3">diagram pending</div>
         )}
-        <p className="mt-4 font-display text-[17px] italic text-fg-2">Fig. {index + 2}. System overview.</p>
+        <p className="mt-4 font-display text-[17px] italic text-fg-2">Fig. {index + 1}. System overview.</p>
       </div>
       <div className="flex flex-col gap-5 p-6 md:p-10">
         <div className="font-mono text-[13px] text-fg-3">

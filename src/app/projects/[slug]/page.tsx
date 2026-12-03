@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense, type ReactNode } from "react";
 import { ArchitectureDiagram } from "@/components/architecture-diagram";
+import { PipelineFigure } from "@/components/pipeline-figure";
 import { ButtonLink, Container, Tag } from "@/components/ui";
 import { getProject, projects } from "@/content/projects";
 import { isShown } from "@/lib/placeholders";
@@ -101,7 +102,12 @@ async function ProjectArticle({ params }: { params: PageProps<"/projects/[slug]"
           <div className="min-w-0">
             <Block id="overview" title="Overview"><Prose paragraphs={d.overview} /></Block>
             <Block id="problem" title="Problem"><Prose paragraphs={d.problem} /></Block>
-            <Block id="solution" title="Solution"><Prose paragraphs={d.solution} /></Block>
+            <Block id="solution" title="Solution">
+              <Prose paragraphs={d.solution} />
+              {project.slug === "enterprise-ai-knowledge-assistant" && (
+                <div className="mt-10 max-w-[560px]"><PipelineFigure /></div>
+              )}
+            </Block>
 
             <Block id="architecture" title="Architecture">
               <Prose paragraphs={[d.architecture.intro]} />
@@ -112,7 +118,7 @@ async function ProjectArticle({ params }: { params: PageProps<"/projects/[slug]"
                   </div>
                 </div>
                 <figcaption className="mt-4 font-display text-[18px] italic text-fg-2">
-                  Fig. 1. Components and the numbered flows between them.
+                  Fig. 2. Components and the numbered flows between them.
                 </figcaption>
               </figure>
               <ol className="mt-8 grid gap-x-10 gap-y-4 md:grid-cols-2">

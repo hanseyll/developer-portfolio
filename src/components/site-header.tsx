@@ -1,27 +1,27 @@
 "use client";
 
-import { Menu, X } from "lucide-react";
+import { FolderOpen, House, Layers, Mail, Menu, UserRound, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { profile } from "@/content/profile";
 
 const NAV = [
-  { id: "top", label: "Home" },
-  { id: "projects", label: "Projects" },
-  { id: "about", label: "About" },
-  { id: "skills", label: "Skills" },
-  { id: "contact", label: "Contact" },
+  { id: "top", label: "Home", icon: House },
+  { id: "projects", label: "Projects", icon: FolderOpen },
+  { id: "about", label: "About", icon: UserRound },
+  { id: "skills", label: "Skills", icon: Layers },
+  { id: "contact", label: "Contact", icon: Mail },
 ];
 
 function ResumeLink({ className = "" }: { className?: string }) {
   const { resume } = profile;
   return resume.available ? (
-    <a href={resume.href} download className={`inline-flex min-h-10 items-center rounded-md border border-line-strong px-3 text-[14px] font-medium transition-colors duration-150 hover:border-fg-3 hover:bg-card ${className}`}>
-      Resume
+    <a href={resume.href} download className={`inline-flex min-h-10 items-center rounded-full border border-line-strong px-4 text-[14px] font-medium transition-colors duration-150 hover:border-fg-3 hover:bg-bg-2 ${className}`}>
+      Download CV
     </a>
   ) : (
-    <Link href="/#contact" title="Resume on request" className={`inline-flex min-h-10 items-center rounded-md border border-line-strong px-3 text-[14px] font-medium transition-colors duration-150 hover:border-fg-3 hover:bg-card ${className}`}>
-      Resume on request
+    <Link href="/#contact" title="Resume on request" className={`inline-flex min-h-10 items-center rounded-full border border-line-strong px-4 text-[14px] font-medium transition-colors duration-150 hover:border-fg-3 hover:bg-bg-2 ${className}`}>
+      CV on request
     </Link>
   );
 }
@@ -63,28 +63,29 @@ export function SiteHeader() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-bg">
-      <div className="mx-auto flex h-16 w-full max-w-[1120px] items-center justify-between px-6 md:px-8">
+    <header className="sticky top-0 z-40 bg-bg">
+      <div className="mx-auto flex h-20 w-full max-w-[1120px] items-center justify-between px-6 md:px-8">
         <Link href="/" className="flex items-center gap-3" aria-label={`${profile.name}, home`}>
-          <span className="grid size-8 place-items-center rounded-md border border-line-strong font-display text-[19px] leading-none">
+          <span className="grid size-9 place-items-center rounded-full bg-fg font-display text-[19px] leading-none text-bg">
             {profile.monogram}
           </span>
-          <span className="hidden text-[15px] font-medium sm:inline">{profile.name}</span>
+          <span className="hidden whitespace-nowrap text-[15px] font-medium sm:inline md:hidden lg:inline">{profile.name}</span>
         </Link>
 
-        <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 rounded-full border border-line bg-bg p-1.5 shadow-[0_1px_3px_rgb(17_17_19/0.06)] md:flex">
           {NAV.map((n) => (
             <Link
               key={n.id}
               href={`/#${n.id}`}
               aria-current={active === n.id ? "true" : undefined}
-              className="rounded-md px-3 py-2 text-[14px] text-fg-2 transition-colors duration-150 hover:text-fg aria-[current=true]:text-fg"
+              className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-[14px] text-fg-2 transition-colors duration-150 hover:text-fg aria-[current=true]:bg-fg aria-[current=true]:text-bg"
             >
+              <n.icon size={16} strokeWidth={1.75} aria-hidden />
               {n.label}
             </Link>
           ))}
-          <ResumeLink className="ml-3" />
         </nav>
+        <div className="hidden lg:block"><ResumeLink className="whitespace-nowrap" /></div>
 
         <button
           type="button"
@@ -99,7 +100,7 @@ export function SiteHeader() {
       </div>
 
       {open && (
-        <div ref={panel} id="mobile-nav" className="border-t border-line bg-bg md:hidden">
+        <div ref={panel} id="mobile-nav" className="border-y border-line bg-bg md:hidden">
           <nav aria-label="Main" className="mx-auto flex max-w-[1120px] flex-col px-6 py-4">
             {NAV.map((n) => (
               <Link

@@ -36,7 +36,7 @@ const knowledgeAssistantDiagram: Diagram = {
   height: 420,
   nodes: [
     { id: "ui", x: 20, y: 178, title: "Web UI", subtitle: "React + TypeScript" },
-    { id: "api", x: 300, y: 60, title: "FastAPI API", subtitle: "auth, retrieval, generation", emphasis: true },
+    { id: "api", x: 300, y: 60, title: "FastAPI API", subtitle: "auth, RAG, answers", emphasis: true },
     { id: "blob", x: 300, y: 178, title: "Blob storage", subtitle: "original files" },
     { id: "worker", x: 300, y: 296, title: "Ingestion worker", subtitle: "extract, chunk, embed" },
     { id: "redis", x: 600, y: 10, title: "Redis", subtitle: "cache, rate limits" },

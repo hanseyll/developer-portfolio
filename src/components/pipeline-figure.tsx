@@ -18,8 +18,6 @@ const CYCLE = 7; // seconds for one pass
 export function PipelineFigure() {
   return (
     <figure className="relative">
-      {/* The one gradient: a faint wash behind the figure. */}
-      <div aria-hidden className="pointer-events-none absolute -inset-10 -z-10 bg-[radial-gradient(closest-side,rgb(139_92_246/0.10),transparent)]" />
       <div className="rounded-lg border border-line bg-bg-2 p-6 md:p-8">
         <div className="mb-6 flex items-center justify-between font-mono text-[13px] text-fg-3">
           <span>rag.pipeline</span>
@@ -51,7 +49,7 @@ export function PipelineFigure() {
         </ol>
       </div>
       <figcaption className="mt-4 font-display text-[18px] italic text-fg-2">
-        Fig. 1. The retrieval pipeline behind the Enterprise AI Knowledge Assistant.
+        Fig. 1. The retrieval pipeline, one question at a time.
       </figcaption>
       <style>{`
         @keyframes pulse-run { 0% { transform: translateY(0); opacity: 0 } 4% { opacity: 1 } 86% { transform: translateY(100%); opacity: 1 } 92%, 100% { transform: translateY(100%); opacity: 0 } }
